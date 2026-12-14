@@ -26,7 +26,7 @@ Senior Full-Stack Engineer with 5+ years of experience building scalable applica
 | --- | --- |
 | **[AskDoc](https://github.com/ElayadeIsmail/ask-document)** | Upload PDFs, then ask questions with page-level citations. Text from PyMuPDF (Tesseract when a scan needs OCR), embeddings in Chroma, answers from Ollama. |
 | **[Weight Tracker](https://github.com/ElayadeIsmail/weight-tracker)** | Expo app for daily weight and meals. A photo goes through a Supabase function to a Groq vision model and comes back as calories and macros. |
-| **[ielayade.dev](https://www.ielayade.dev)** | Portfolio — work, experience, and resume. Built with Astro. [Source](https://github.com/ElayadeIsmail/ielayade) |
+| **[ielayade.dev](https://www.ielayade.dev)** | Portfolio — work, experience, and resume. Built with Astro. |
 | **[Image Optimizer](https://www.ielayade.dev/#projects)** | Shopify app that cuts image weight by about 20% and store load time by about 15%. |
 
 ## Stack
